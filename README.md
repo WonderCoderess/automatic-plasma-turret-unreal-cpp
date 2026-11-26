@@ -99,3 +99,18 @@ Third-party assets and audio remain subject to their respective licenses.
 - `TurretProjectile.h` and `TurretProjectile.cpp`.
 
 No `.uproject` or `.uasset` files are included, so this repository cannot be opened directly as an Unreal Engine project. Other ArenaShooter mechanics visible in the scene are outside the scope of this showcase.
+
+## Assignment Feedback and Planned Improvements
+
+### Assignment Feedback (26/1//2026)
+- Positive feedback on the overall implementation.
+- Successfully implemented a nearly complete, functional turret.
+
+### Planned Improvements (TODO)
+- [ ] **Optimize TickComponent**
+  - Verify whether the Trace is still executed every frame  after disabling the laser.
+  - Prevent unnecessary Trace calls when the laser is disabled  to improve performance.
+
+- [ ] **Optimize Distance Calculations**
+  - Use `FVector::DistSquared()` for distance comparisons.
+  - Avoid unnecessary square root calculations by comparing squared distances instead.
